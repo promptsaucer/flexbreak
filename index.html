@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-DveYAuYn.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BE6Ta3eJ.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-gUAWRF-6.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CZ5LbZJW.css">
   </head>
   <body>
     <main>
@@ -71,7 +71,7 @@
             </div>
             <p id="today-now" class="today-now" role="status"></p>
             <div id="today-timeline" class="today-timeline"></div>
-            <p class="hint today-hint">Click a work block to add time to it or move it to tomorrow.</p>
+            <p class="hint today-hint">Click a work block to add time or move it, or drag it to a new time.</p>
             <div id="block-actions" class="block-actions" hidden>
               <div class="block-actions-head">
                 <p id="block-actions-title" class="block-actions-title"></p>
@@ -82,6 +82,8 @@
                 <button type="button" class="secondary" data-add-minutes="15">+15 min</button>
                 <button type="button" class="secondary" data-add-minutes="30">+30 min</button>
                 <button type="button" id="move-tomorrow" class="secondary">Move to tomorrow</button>
+                <button type="button" class="secondary" data-move-minutes="-15">↑ 15 min earlier</button>
+                <button type="button" class="secondary" data-move-minutes="15">↓ 15 min later</button>
               </div>
             </div>
             <p id="today-status" class="save-status" role="status"></p>
@@ -174,6 +176,13 @@
           <button type="button" id="randomizer-done" class="done-button">Done</button>
         </div>
       </div>
+    </dialog>
+    <dialog id="break-prompt" class="break-prompt" aria-labelledby="break-title">
+      <p id="break-emoji" class="break-emoji" aria-hidden="true"></p>
+      <h2 id="break-title">Break time!</h2>
+      <p id="break-exercise" class="break-exercise"></p>
+      <p id="break-left" class="hint"></p>
+      <button type="button" id="break-done" class="done-button">Done</button>
     </dialog>
   </body>
 </html>
