@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-nX1FpK-v.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CUinwPwZ.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-DveYAuYn.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BE6Ta3eJ.css">
   </head>
   <body>
     <main>
@@ -63,6 +63,30 @@
         </div>
 
         <div class="side">
+          <section class="card today" aria-labelledby="today-title">
+            <div class="today-head">
+              <h2 id="today-title"><span aria-hidden="true">⏱️</span> Today</h2>
+              <span id="today-state" class="today-state"></span>
+              <button type="button" id="toggle-today" class="secondary"></button>
+            </div>
+            <p id="today-now" class="today-now" role="status"></p>
+            <div id="today-timeline" class="today-timeline"></div>
+            <p class="hint today-hint">Click a work block to add time to it or move it to tomorrow.</p>
+            <div id="block-actions" class="block-actions" hidden>
+              <div class="block-actions-head">
+                <p id="block-actions-title" class="block-actions-title"></p>
+                <button type="button" id="close-block-actions" class="remove" aria-label="Close">✕</button>
+              </div>
+              <div class="block-actions-buttons">
+                <button type="button" class="secondary" data-add-minutes="5">+5 min</button>
+                <button type="button" class="secondary" data-add-minutes="15">+15 min</button>
+                <button type="button" class="secondary" data-add-minutes="30">+30 min</button>
+                <button type="button" id="move-tomorrow" class="secondary">Move to tomorrow</button>
+              </div>
+            </div>
+            <p id="today-status" class="save-status" role="status"></p>
+          </section>
+
           <section class="card plan" aria-live="polite">
             <h2><span aria-hidden="true">🗓️</span> Your week</h2>
             <p id="week-range" class="hint"></p>
