@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-gUAWRF-6.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CZ5LbZJW.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-DnBbFzl4.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BXtOLdzk.css">
   </head>
   <body>
     <main>
@@ -58,6 +58,20 @@
               Exercise time per break
               <select id="exercise-time"></select>
             </label>
+            <fieldset class="exercise-picks">
+              <legend>Exercises in your breaks</legend>
+              <p class="hint">Breaks take turns through the ticked ones.</p>
+              <div id="exercise-list" class="exercise-list"></div>
+            </fieldset>
+            <form id="add-exercise" class="add-exercise" novalidate>
+              <input id="new-exercise-name" aria-label="New exercise name" placeholder="Add your own, e.g. Stretching" maxlength="40" />
+              <select id="new-exercise-kind" aria-label="How the new exercise is counted">
+                <option value="reps">Count reps</option>
+                <option value="time">Do for the time</option>
+              </select>
+              <button type="submit" class="secondary">+ Add exercise</button>
+            </form>
+            <p id="exercise-status" class="save-status" role="status"></p>
             <button type="button" id="open-randomizer" class="secondary random-button">🎲 Random exercise</button>
           </section>
         </div>
