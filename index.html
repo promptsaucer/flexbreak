@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-DjarQTLa.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CsqFWA2U.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-yLZ4axas.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-DcqZ14Jh.css">
   </head>
   <body>
     <main>
@@ -20,6 +20,9 @@
         <div class="header-actions">
           <button type="button" id="open-notepad" class="header-button" aria-keyshortcuts="N" title="Open the notepad (N)">
             <span aria-hidden="true">🗒️</span> Notepad <kbd aria-hidden="true">N</kbd>
+          </button>
+          <button type="button" id="open-sleep" class="header-button" title="Go to the sleep tracker">
+            <span aria-hidden="true">😴</span> Sleep
           </button>
           <button type="button" id="theme-toggle" class="header-button"></button>
         </div>
@@ -132,7 +135,7 @@
           </section>
 
           <section class="card sleep" aria-labelledby="sleep-title">
-            <h2 id="sleep-title"><span aria-hidden="true">😴</span> Sleep tracker</h2>
+            <h2 id="sleep-title" tabindex="-1"><span aria-hidden="true">😴</span> Sleep tracker</h2>
             <p class="hint">Each morning, log when you went to bed and woke up. Your rating covers the last 7 nights.</p>
             <div id="sleep-rating" class="sleep-rating" aria-live="polite"></div>
             <form id="sleep-form" class="sleep-form" novalidate>
