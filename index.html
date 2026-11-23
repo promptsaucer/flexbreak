@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-DnBbFzl4.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BXtOLdzk.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-DjarQTLa.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CsqFWA2U.css">
   </head>
   <body>
     <main>
@@ -73,6 +73,22 @@
             </form>
             <p id="exercise-status" class="save-status" role="status"></p>
             <button type="button" id="open-randomizer" class="secondary random-button">🎲 Random exercise</button>
+          </section>
+
+          <section class="card">
+            <h2><span aria-hidden="true">💾</span> Backup</h2>
+            <p class="hint">FlexBreak keeps everything in this browser only. Download a backup to keep it safe, or to move it to another browser.</p>
+            <div class="backup-buttons">
+              <button type="button" id="download-backup" class="secondary">Download backup</button>
+              <button type="button" id="restore-backup" class="secondary">Restore from backup</button>
+              <input type="file" id="restore-file" accept=".json,application/json" hidden />
+            </div>
+            <div id="restore-confirm" class="clear-confirm" hidden>
+              <p id="restore-question"></p>
+              <button type="button" id="confirm-restore" class="danger">Yes, restore it</button>
+              <button type="button" id="cancel-restore" class="secondary">Cancel</button>
+            </div>
+            <p id="backup-status" class="save-status" role="status"></p>
           </section>
         </div>
 
