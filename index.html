@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-yLZ4axas.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-DcqZ14Jh.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-N75AYitG.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-Bs9doNgK.css">
   </head>
   <body>
     <main>
@@ -23,6 +23,9 @@
           </button>
           <button type="button" id="open-sleep" class="header-button" title="Go to the sleep tracker">
             <span aria-hidden="true">😴</span> Sleep
+          </button>
+          <button type="button" id="open-summary" class="header-button" title="Go to this week's summary">
+            <span aria-hidden="true">📊</span> Summary
           </button>
           <button type="button" id="theme-toggle" class="header-button"></button>
         </div>
@@ -132,6 +135,18 @@
             <div id="plan-notes"></div>
             <div id="day-list" class="day-list"></div>
             <p id="save-status" class="save-status" role="status"></p>
+          </section>
+
+          <section class="card summary" aria-labelledby="summary-title">
+            <h2 id="summary-title" tabindex="-1"><span aria-hidden="true">📊</span> This week</h2>
+            <div id="summary-todo" class="summary-todo"></div>
+            <h3 class="summary-heading">Missed</h3>
+            <ul id="summary-missed" class="summary-list"></ul>
+            <h3 class="summary-heading">Exercise</h3>
+            <p id="summary-exercise" class="summary-count"></p>
+            <ul id="summary-totals" class="summary-list"></ul>
+            <p class="hint">A break counts when you press Done on its pop-up. Missed today's? Press "I did it".</p>
+            <p id="summary-status" class="save-status" role="status"></p>
           </section>
 
           <section class="card sleep" aria-labelledby="sleep-title">
