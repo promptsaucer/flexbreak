@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-CAATLVip.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CkjH3pWm.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-CFlClJsw.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BKMlPpRB.css">
   </head>
   <body>
     <main>
@@ -265,6 +265,7 @@
     <dialog id="alarm-ring" class="break-prompt alarm-ring" aria-labelledby="alarm-ring-title">
       <p class="break-emoji" aria-hidden="true">⏰</p>
       <h2 id="alarm-ring-title"></h2>
+      <div id="alarm-ringing">
       <p class="hint">To stop the alarm, first do:</p>
       <p id="alarm-exercise" class="break-exercise"></p>
       <div id="alarm-camera" class="alarm-camera" hidden>
@@ -273,6 +274,12 @@
       </div>
       <p id="alarm-wait" class="hint" role="status"></p>
       <button type="button" id="alarm-stop" class="done-button" disabled>I'm up</button>
+      </div>
+      <div id="alarm-log" hidden>
+        <p class="hint">Log last night in the sleep tracker. How rested do you feel?</p>
+        <div id="alarm-rested" class="alarm-rested"></div>
+        <button type="button" id="alarm-skip" class="secondary">Skip</button>
+      </div>
     </dialog>
     <dialog id="break-prompt" class="break-prompt" aria-labelledby="break-title">
       <p id="break-emoji" class="break-emoji" aria-hidden="true"></p>
