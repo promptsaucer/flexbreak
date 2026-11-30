@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-CIjHvTTg.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-ytmyDRZR.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-CN-DYy6J.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index--H7zkDcH.css">
   </head>
   <body>
     <main>
@@ -109,6 +109,11 @@
               <button type="button" id="toggle-today" class="secondary"></button>
             </div>
             <p id="today-now" class="today-now" role="status"></p>
+            <div id="work-checks" class="work-checks" hidden>
+              <p class="work-checks-title">Did you work on these?</p>
+              <ul id="work-check-list" class="work-check-list"></ul>
+            </div>
+            <p id="work-check-status" class="save-status" role="status"></p>
             <div id="today-timeline" class="today-timeline"></div>
             <p class="hint today-hint">Click a work block to add time or move it, or drag it to a new time.</p>
             <div id="block-actions" class="block-actions" hidden>
@@ -272,6 +277,7 @@
       <h2 id="break-title">Break time!</h2>
       <p id="break-exercise" class="break-exercise"></p>
       <p id="break-left" class="hint"></p>
+      <div id="break-work-check" class="work-check" hidden></div>
       <button type="button" id="break-done" class="done-button">Done</button>
     </dialog>
   </body>
