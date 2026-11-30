@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-N75AYitG.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-Bs9doNgK.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-Dz5WYTg5.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CCJ02tnI.css">
   </head>
   <body>
     <main>
@@ -26,6 +26,9 @@
           </button>
           <button type="button" id="open-summary" class="header-button" title="Go to this week's summary">
             <span aria-hidden="true">📊</span> Summary
+          </button>
+          <button type="button" id="open-alarm" class="header-button" title="Set a wake-up alarm or a nap">
+            <span aria-hidden="true">⏰</span> Alarm
           </button>
           <button type="button" id="theme-toggle" class="header-button"></button>
         </div>
@@ -224,6 +227,36 @@
           <button type="button" id="randomizer-done" class="done-button">Done</button>
         </div>
       </div>
+    </dialog>
+    <dialog id="alarm" class="notepad" aria-labelledby="alarm-title">
+      <div class="notepad-head">
+        <h2 id="alarm-title"><span aria-hidden="true">⏰</span> Alarm</h2>
+        <button type="button" id="close-alarm" class="remove" aria-label="Close the alarm window">✕</button>
+      </div>
+      <p class="hint">It only rings while this tab is open and the laptop stays awake, and after you've clicked the page once (browsers need that for sound). To stop it, do a short exercise first.</p>
+      <label class="alarm-toggle">
+        <input type="checkbox" id="wake-alarm" />
+        Wake-up alarm
+      </label>
+      <p id="wake-alarm-time" class="hint"></p>
+      <h3 class="alarm-heading">Nap</h3>
+      <div class="nap-choices">
+        <button type="button" class="secondary" data-nap-minutes="1">1 min (test)</button>
+        <button type="button" class="secondary" data-nap-minutes="15">15 min</button>
+        <button type="button" class="secondary" data-nap-minutes="20">20 min</button>
+        <button type="button" class="secondary" data-nap-minutes="30">30 min</button>
+        <button type="button" class="secondary" data-nap-minutes="45">45 min</button>
+      </div>
+      <p id="nap-status" class="save-status" role="status"></p>
+      <button type="button" id="cancel-nap" class="secondary" hidden>Cancel nap</button>
+    </dialog>
+    <dialog id="alarm-ring" class="break-prompt alarm-ring" aria-labelledby="alarm-ring-title">
+      <p class="break-emoji" aria-hidden="true">⏰</p>
+      <h2 id="alarm-ring-title"></h2>
+      <p class="hint">To stop the alarm, first do:</p>
+      <p id="alarm-exercise" class="break-exercise"></p>
+      <p id="alarm-wait" class="hint" role="status"></p>
+      <button type="button" id="alarm-stop" class="done-button" disabled>I'm up</button>
     </dialog>
     <dialog id="break-prompt" class="break-prompt" aria-labelledby="break-title">
       <p id="break-emoji" class="break-emoji" aria-hidden="true"></p>
