@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-Dz5WYTg5.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CCJ02tnI.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-CIjHvTTg.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-ytmyDRZR.css">
   </head>
   <body>
     <main>
@@ -239,6 +239,11 @@
         Wake-up alarm
       </label>
       <p id="wake-alarm-time" class="hint"></p>
+      <label class="alarm-toggle">
+        <input type="checkbox" id="camera-count" />
+        Count my reps with the camera
+      </label>
+      <p class="hint">For push-ups, squats and jumping jacks: I'm up unlocks once the camera has counted them all. Stand back so it sees your whole body (from the side for push-ups). The video stays on this laptop and isn't saved.</p>
       <h3 class="alarm-heading">Nap</h3>
       <div class="nap-choices">
         <button type="button" class="secondary" data-nap-minutes="1">1 min (test)</button>
@@ -255,6 +260,10 @@
       <h2 id="alarm-ring-title"></h2>
       <p class="hint">To stop the alarm, first do:</p>
       <p id="alarm-exercise" class="break-exercise"></p>
+      <div id="alarm-camera" class="alarm-camera" hidden>
+        <video id="alarm-video" playsinline muted aria-label="Your camera, counting reps"></video>
+        <p id="alarm-count" class="alarm-count" aria-live="polite"></p>
+      </div>
       <p id="alarm-wait" class="hint" role="status"></p>
       <button type="button" id="alarm-stop" class="done-button" disabled>I'm up</button>
     </dialog>
