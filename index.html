@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-CFlClJsw.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BKMlPpRB.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-BTRj5TFT.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BrpDqSQE.css">
   </head>
   <body>
     <main>
@@ -286,6 +286,12 @@
       <h2 id="break-title">Break time!</h2>
       <p id="break-exercise" class="break-exercise"></p>
       <p id="break-left" class="hint"></p>
+      <button type="button" id="break-camera-start" class="secondary break-camera-start" hidden>📷 Count my reps</button>
+      <div id="break-camera" class="alarm-camera" hidden>
+        <video id="break-video" playsinline muted aria-label="Your camera, counting reps"></video>
+        <p id="break-count" class="alarm-count" aria-live="polite"></p>
+      </div>
+      <p id="break-camera-note" class="hint break-camera-note" role="status"></p>
       <div id="break-work-check" class="work-check" hidden></div>
       <button type="button" id="break-done" class="done-button">Done</button>
     </dialog>
