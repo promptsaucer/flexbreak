@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-Y8wKyTe_.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-14p2jO_C.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-DyOXOVr4.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-T6sm1OW-.css">
   </head>
   <body>
     <main>
@@ -38,6 +38,7 @@
           </button>
           <button type="button" id="toggle-notify" class="header-button notify-button" title="Get a desktop notification when a break starts or ends, or an alarm rings"></button>
           <button type="button" id="theme-toggle" class="header-button"></button>
+          <button type="button" id="open-guide" class="header-button guide-button" aria-label="How FlexBreak works" title="How FlexBreak works">?</button>
         </div>
         <h1><span aria-hidden="true">💪</span> FlexBreak</h1>
         <p class="tagline">Get your work done. Move between it. Feel great.</p>
@@ -308,6 +309,22 @@
         <div id="alarm-rested" class="alarm-rested"></div>
         <button type="button" id="alarm-skip" class="secondary">Skip</button>
       </div>
+    </dialog>
+    <dialog id="welcome" class="welcome" aria-labelledby="welcome-title">
+      <h2 id="welcome-title"><span aria-hidden="true">👋</span> Welcome to FlexBreak</h2>
+      <ul class="welcome-steps">
+        <li><span aria-hidden="true">📝</span> <span>Add your <strong>assignments</strong>: how long each will take and when it's due.</span></li>
+        <li><span aria-hidden="true">📅</span> <span>FlexBreak <strong>plans them into your week</strong>, around classes, meals and sleep.</span></li>
+        <li><span aria-hidden="true">⏱️</span> <span><strong>Today</strong> counts down each work block. When a break starts, you get an exercise to do.</span></li>
+        <li><span aria-hidden="true">⏰</span> <span>The buttons at the top have an alarm, a sleep tracker, and your weekly summary and streak.</span></li>
+      </ul>
+      <div class="welcome-actions">
+        <button type="button" id="welcome-example" class="secondary">➕ Add an example assignment</button>
+        <button type="button" id="welcome-break" class="secondary">💪 Try a break now</button>
+      </div>
+      <p id="welcome-status" class="save-status" role="status"></p>
+      <button type="button" id="welcome-close" class="done-button">Got it</button>
+      <p class="hint welcome-hint">Open this again any time with the <strong>?</strong> button at the top.</p>
     </dialog>
     <dialog id="break-prompt" class="break-prompt" aria-labelledby="break-title">
       <p id="break-emoji" class="break-emoji" aria-hidden="true"></p>
