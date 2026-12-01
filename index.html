@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-D03h6tOq.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CQjlG7uF.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-Y8wKyTe_.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-14p2jO_C.css">
   </head>
   <body>
     <main>
@@ -71,7 +71,16 @@
 
           <section class="card">
             <h2><span aria-hidden="true">🏃</span> Exercise breaks</h2>
-            <p class="hint">How long you want to exercise on each 5-minute break. FlexBreak sizes the reps to fit.</p>
+            <div class="block-lengths">
+              <label>Work for <select id="work-length"></select> min,</label>
+              <label>then break for <select id="break-length"></select> min</label>
+            </div>
+            <label class="long-break">
+              <input type="checkbox" id="long-break-on" />
+              A longer break every 4th break:
+              <select id="long-break-length" aria-label="Longer break length"></select> min
+            </label>
+            <p id="exercise-hint" class="hint">How long you want to exercise on each 5-minute break. FlexBreak sizes the reps to fit.</p>
             <label>
               Exercise time per break
               <select id="exercise-time"></select>
