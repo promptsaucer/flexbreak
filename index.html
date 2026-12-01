@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-CyJI9Hcw.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BrpDqSQE.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-0AmmN83E.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CQjlG7uF.css">
   </head>
   <body>
     <main>
@@ -152,6 +152,18 @@
             <div id="summary-todo" class="summary-todo"></div>
             <h3 class="summary-heading">Missed</h3>
             <ul id="summary-missed" class="summary-list"></ul>
+            <h3 class="summary-heading">Goals</h3>
+            <p id="goal-streak" class="goal-streak"></p>
+            <p id="goal-today" class="hint goal-today"></p>
+            <div id="goal-bar" class="goal-bar" role="progressbar" aria-label="Breaks this week" aria-valuemin="0">
+              <div id="goal-bar-fill" class="goal-bar-fill"></div>
+            </div>
+            <p id="goal-week" class="goal-week"></p>
+            <div class="goal-settings">
+              <label>Daily goal <input type="number" id="goal-daily" class="goal-input" min="1" max="20" /> breaks</label>
+              <label>Weekly goal <input type="number" id="goal-weekly" class="goal-input" min="1" max="140" /> breaks</label>
+            </div>
+            <p id="goal-status" class="save-status" role="status"></p>
             <h3 class="summary-heading">Exercise</h3>
             <p id="summary-exercise" class="summary-count"></p>
             <ul id="summary-totals" class="summary-list"></ul>
