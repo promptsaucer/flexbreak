@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-DyOXOVr4.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-T6sm1OW-.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-DhXsbhlR.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BBys3qdi.css">
   </head>
   <body>
     <main>
@@ -135,6 +135,7 @@
             <p id="work-check-status" class="save-status" role="status"></p>
             <div id="today-timeline" class="today-timeline"></div>
             <p class="hint today-hint">Click a work block to add time or move it, or drag it to a new time.</p>
+            <button type="button" id="open-review" class="secondary review-button">🌙 Review my day</button>
             <div id="block-actions" class="block-actions" hidden>
               <div class="block-actions-head">
                 <p id="block-actions-title" class="block-actions-title"></p>
@@ -309,6 +310,28 @@
         <div id="alarm-rested" class="alarm-rested"></div>
         <button type="button" id="alarm-skip" class="secondary">Skip</button>
       </div>
+    </dialog>
+    <dialog id="review" class="welcome review" aria-labelledby="review-title">
+      <h2 id="review-title"><span aria-hidden="true">🌙</span> Your day</h2>
+      <h3 class="summary-heading">Worked on</h3>
+      <ul id="review-worked" class="review-list"></ul>
+      <p id="review-unanswered" class="review-unanswered" hidden>
+        <span id="review-unanswered-text"></span>
+        <button type="button" id="review-answer" class="secondary">Answer them</button>
+      </p>
+      <h3 class="summary-heading">Moved</h3>
+      <p id="review-moved" class="review-line"></p>
+      <p id="review-goal" class="review-line"></p>
+      <h3 class="summary-heading">Tomorrow</h3>
+      <p id="review-tomorrow" class="review-line"></p>
+      <h3 class="summary-heading">Bedtime</h3>
+      <p id="review-bedtime" class="review-line"></p>
+      <fieldset class="review-rating">
+        <legend>How did today go?</legend>
+        <div id="review-rating" class="review-rating-choices"></div>
+      </fieldset>
+      <p id="review-status" class="save-status" role="status"></p>
+      <button type="button" id="review-close" class="done-button">Good night</button>
     </dialog>
     <dialog id="welcome" class="welcome" aria-labelledby="welcome-title">
       <h2 id="welcome-title"><span aria-hidden="true">👋</span> Welcome to FlexBreak</h2>
