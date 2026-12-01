@@ -5,19 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FlexBreak</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>" />
+    <link rel="manifest" href="/flexbreak/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/flexbreak/icons/apple-touch-icon.png" />
+    <meta name="theme-color" content="#ff7a59" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-0AmmN83E.js"></script>
+    <script type="module" crossorigin src="/flexbreak/assets/index-D03h6tOq.js"></script>
     <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CQjlG7uF.css">
   </head>
   <body>
     <main>
       <header>
         <div class="header-actions">
+          <button type="button" id="install-app" class="header-button" title="Install FlexBreak as an app with its own window" hidden>
+            <span aria-hidden="true">⬇</span> Install app
+          </button>
           <button type="button" id="open-notepad" class="header-button" aria-keyshortcuts="N" title="Open the notepad (N)">
             <span aria-hidden="true">🗒️</span> Notepad <kbd aria-hidden="true">N</kbd>
           </button>
@@ -36,6 +42,7 @@
         <h1><span aria-hidden="true">💪</span> FlexBreak</h1>
         <p class="tagline">Get your work done. Move between it. Feel great.</p>
         <p id="notify-status" class="notify-status" role="status"></p>
+        <p id="install-status" class="notify-status" role="status"></p>
       </header>
 
       <div class="layout">
