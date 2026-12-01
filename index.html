@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-DhXsbhlR.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BBys3qdi.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-BsJgIpgq.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-DPQtxRL6.css">
   </head>
   <body>
     <main>
@@ -214,6 +214,21 @@
               <div id="archive-weeks" class="archive-weeks"></div>
             </details>
             <p class="hint sleep-note">Based only on the times you log. It's a rough guide, not medical advice.</p>
+          </section>
+          <section class="card history" aria-labelledby="history-title">
+            <h2 id="history-title"><span aria-hidden="true">📈</span> History</h2>
+            <div class="history-range" role="group" aria-label="How far back">
+              <button type="button" class="secondary" data-history-range="7" aria-pressed="false">1 week</button>
+              <button type="button" class="secondary" data-history-range="28" aria-pressed="true">4 weeks</button>
+              <button type="button" class="secondary" data-history-range="91" aria-pressed="false">3 months</button>
+            </div>
+            <p id="history-finding" class="history-finding"></p>
+            <div id="history-charts" class="history-charts"></div>
+            <details class="history-table-box">
+              <summary>Show as a table</summary>
+              <div id="history-table" class="history-table-scroll"></div>
+            </details>
+            <p class="hint">Faded breaks and work bars are days off. Missing bars mean no data for that day.</p>
           </section>
         </div>
       </div>
