@@ -76,10 +76,14 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => event.waitUntil(self.clients.claim()));
 
-/** The page: from the internet if possible (saving it), otherwise the saved copy. */
+/**
+ * The page: from the internet if possible (saving it), otherwise the saved copy.
+ * "no-cache" checks with the server every time, so a newly published version shows
+ * up right away instead of after the browser's own copy expires (up to 10 minutes).
+ */
 async function page(event) {
   try {
-    const response = await fetch(event.request);
+    const response = await fetch(new Request(event.request.url, { cache: "no-cache", credentials: "same-origin" }));
     if (response.ok) event.waitUntil(saveApp(response.clone()));
     return response;
   } catch {
