@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-i6A1ONDw.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-P5GLP7b0.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-Y912MHaY.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BM99pJu6.css">
   </head>
   <body>
     <main>
@@ -240,6 +240,42 @@
         </div>
       </div>
     </main>
+
+    <footer class="app-footer">
+      <button type="button" id="open-about" class="footer-link">About &amp; credits</button>
+    </footer>
+
+    <dialog id="about" class="welcome about" aria-labelledby="about-title">
+      <h2 id="about-title"><span aria-hidden="true">💪</span> About FlexBreak</h2>
+      <p>Made by Broderick in 2026, built with Claude, for CS 124 at the University of Illinois.</p>
+      <h3>Free for anyone</h3>
+      <p>
+        FlexBreak is in the public domain under
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0</a>: anyone may
+        use, copy, change or share it, for anything, without asking. That covers FlexBreak's own work; the parts below keep their own terms.
+      </p>
+      <h3>Made with work from others</h3>
+      <ul class="about-credits">
+        <li>
+          <strong>Pose tracking:</strong> <a href="https://ai.google.dev/edge/mediapipe" target="_blank" rel="noopener noreferrer">MediaPipe</a>
+          by Google, under the Apache 2.0 license, and Google's pose model, loaded from Google's servers when you turn the camera on.
+        </li>
+        <li>
+          <strong>Fonts:</strong> Fredoka (Milena Brandão, Hafontia) and Nunito (Vernon Adams, Cyreal, Jacques Le Bailly), from
+          <a href="https://fonts.google.com" target="_blank" rel="noopener noreferrer">Google Fonts</a>, under the SIL Open Font License 1.1.
+        </li>
+        <li><strong>Emoji:</strong> drawn by your device's own emoji font.</li>
+        <li>
+          <strong>Build tools:</strong> Vite, TypeScript, Vitest, happy-dom and gh-pages (MIT and Apache 2.0 licenses), used to build and
+          test FlexBreak, not part of the app itself.
+        </li>
+      </ul>
+      <h3>Your data</h3>
+      <p>Everything you enter stays in this browser on this device. The camera picture is never saved or sent anywhere.</p>
+      <div class="welcome-actions">
+        <button type="button" id="about-close" class="done-button">Close</button>
+      </div>
+    </dialog>
 
     <dialog id="notepad" class="notepad" aria-labelledby="notepad-title">
       <div class="notepad-head">
