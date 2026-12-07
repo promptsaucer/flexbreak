@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-Y912MHaY.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BM99pJu6.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-hnnQRPhq.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BIY8vT9m.css">
   </head>
   <body>
     <main>
@@ -107,6 +107,20 @@
               <input type="checkbox" id="speak-tips" />
               🔊 Say form tips out loud while the camera counts
             </label>
+            <fieldset class="reminders">
+              <legend>Reminders while you work</legend>
+              <p class="hint">A small note with a soft chime while Today is running, counting work time only.</p>
+              <div class="reminder-setting">
+                <label><input type="checkbox" id="reminder-water-on" /> 💧 Water: take a sip</label>
+                <select id="reminder-water-every" aria-label="How often to remind you to drink water"></select>
+              </div>
+              <div class="reminder-setting">
+                <label><input type="checkbox" id="reminder-stretch-on" /> 🙆 Stretch: neck and shoulders</label>
+                <select id="reminder-stretch-every" aria-label="How often to remind you to stretch"></select>
+              </div>
+              <button type="button" id="reminder-preview" class="secondary">Show me</button>
+              <p id="reminder-status" class="save-status" role="status"></p>
+            </fieldset>
             <button type="button" id="open-randomizer" class="secondary random-button">🎲 Random exercise</button>
           </section>
 
@@ -445,5 +459,9 @@
       <div id="break-work-check" class="work-check" hidden></div>
       <button type="button" id="break-done" class="done-button">Done</button>
     </dialog>
+    <div id="reminder-note" class="reminder-note" role="status" aria-live="polite" hidden>
+      <p id="reminder-note-text" class="reminder-note-text"></p>
+      <button type="button" id="reminder-done" class="done-button">✓ Done</button>
+    </div>
   </body>
 </html>
