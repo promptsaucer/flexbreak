@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-hnnQRPhq.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-BIY8vT9m.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-BrKGtrGa.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CgFIRgd0.css">
   </head>
   <body>
     <main>
@@ -149,6 +149,10 @@
               <button type="button" id="toggle-today" class="secondary"></button>
             </div>
             <p id="today-now" class="today-now" role="status"></p>
+            <div id="focus-box" class="focus-box" hidden>
+              <label for="focus-input" id="focus-label" class="focus-label">🎯 Focus for this block</label>
+              <input id="focus-input" class="focus-input" maxlength="120" autocomplete="off" placeholder="What will you get done? e.g. finish MP5 part 2" />
+            </div>
             <div id="work-checks" class="work-checks" hidden>
               <p class="work-checks-title">Did you work on these?</p>
               <ul id="work-check-list" class="work-check-list"></ul>
@@ -161,6 +165,10 @@
               <div class="block-actions-head">
                 <p id="block-actions-title" class="block-actions-title"></p>
                 <button type="button" id="close-block-actions" class="remove" aria-label="Close">✕</button>
+              </div>
+              <div class="focus-box">
+                <label for="block-focus-input" class="focus-label">🎯 Focus for this block</label>
+                <input id="block-focus-input" class="focus-input" maxlength="120" autocomplete="off" placeholder="What will you get done?" />
               </div>
               <div class="block-actions-buttons">
                 <button type="button" class="secondary" data-add-minutes="5">+5 min</button>
@@ -409,6 +417,8 @@
         <span id="review-unanswered-text"></span>
         <button type="button" id="review-answer" class="secondary">Answer them</button>
       </p>
+      <h3 id="review-focus-heading" class="summary-heading" hidden>Focus</h3>
+      <ul id="review-focus" class="review-list" hidden></ul>
       <h3 class="summary-heading">Moved</h3>
       <p id="review-moved" class="review-line"></p>
       <p id="review-goal" class="review-line"></p>
@@ -457,6 +467,7 @@
       </div>
       <p id="break-camera-note" class="hint break-camera-note" role="status"></p>
       <div id="break-work-check" class="work-check" hidden></div>
+      <div id="break-focus-check" class="work-check" hidden></div>
       <button type="button" id="break-done" class="done-button">Done</button>
     </dialog>
     <div id="reminder-note" class="reminder-note" role="status" aria-live="polite" hidden>
