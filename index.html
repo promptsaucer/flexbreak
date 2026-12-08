@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-B7ugVgg1.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-B8MedjOJ.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-BZK_NenV.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-CYbazJ2R.css">
   </head>
   <body>
     <main>
@@ -51,6 +51,12 @@
           <section class="card">
             <h2><span aria-hidden="true">📝</span> Assignments</h2>
             <p class="hint">What you need to do, about how long it will take, and when it's due.</p>
+            <form id="quick-add" class="quick-add">
+              <label for="quick-add-input">⚡ Quick add</label>
+              <input type="text" id="quick-add-input" placeholder="e.g. MP7 2h fri" autocomplete="off" aria-describedby="quick-add-status" />
+              <button type="submit">Add</button>
+            </form>
+            <p id="quick-add-status" class="quick-add-status" role="status"></p>
             <p id="estimate-check" class="estimate-check" hidden></p>
             <ul id="assignment-list" class="edit-list"></ul>
             <p id="assignments-empty" class="empty-note">No assignments yet.</p>
