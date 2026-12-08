@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-Btxk_i8t.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-B0pMD0YW.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-SetUauPU.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-DYlrAqin.css">
   </head>
   <body>
     <main>
@@ -158,6 +158,7 @@
             </div>
             <p id="today-now" class="today-now" role="status"></p>
             <p id="short-night-note" class="short-night-note" hidden></p>
+            <button type="button" id="open-focus-mode" class="secondary focus-mode-button">🎧 Focus mode</button>
             <div id="focus-box" class="focus-box" hidden>
               <label for="focus-input" id="focus-label" class="focus-label">🎯 Focus for this block</label>
               <input id="focus-input" class="focus-input" maxlength="120" autocomplete="off" placeholder="What will you get done? e.g. finish MP5 part 2" />
@@ -458,6 +459,17 @@
       <button type="button" id="welcome-close" class="done-button">Got it</button>
       <p class="hint welcome-hint">Open this again any time with the <strong>?</strong> button at the top.</p>
     </dialog>
+    <div id="focus-mode" class="focus-mode" role="region" aria-label="Focus mode" hidden>
+      <div class="focus-mode-inner">
+        <p id="focus-mode-label" class="focus-mode-label"></p>
+        <p id="focus-mode-task" class="focus-mode-task"></p>
+        <p id="focus-mode-countdown" class="focus-mode-countdown"></p>
+        <p id="focus-mode-note" class="focus-mode-note"></p>
+        <p id="focus-mode-next" class="focus-mode-next"></p>
+        <button type="button" id="exit-focus-mode" class="secondary">Exit focus mode <kbd>Esc</kbd></button>
+      </div>
+    </div>
+
     <dialog id="break-prompt" class="break-prompt" aria-labelledby="break-title">
       <p id="break-emoji" class="break-emoji" aria-hidden="true"></p>
       <h2 id="break-title">Break time!</h2>
