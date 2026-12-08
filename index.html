@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-CXcE6NL-.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-DhWtoVmC.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-JqcXSlQV.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-GgjKnXMT.css">
   </head>
   <body>
     <main>
@@ -76,10 +76,14 @@
 
           <section class="card">
             <h2><span aria-hidden="true">📚</span> Classes &amp; commitments</h2>
-            <p class="hint">Things that happen at the same time every week. FlexBreak won't schedule work over them.</p>
+            <p class="hint">Classes that happen every week, and one-time events like a dentist visit. FlexBreak won't schedule work over them.</p>
             <ul id="commitment-list" class="edit-list"></ul>
+            <ul id="event-list" class="edit-list" aria-label="One-time events"></ul>
             <p id="commitments-empty" class="empty-note">No classes or commitments yet.</p>
-            <button type="button" id="add-commitment" class="secondary">+ Add class or commitment</button>
+            <div class="add-buttons">
+              <button type="button" id="add-commitment" class="secondary">+ Add class or commitment</button>
+              <button type="button" id="add-event" class="secondary">+ Add one-time event</button>
+            </div>
           </section>
 
           <section class="card">
