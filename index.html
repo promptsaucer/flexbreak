@@ -14,8 +14,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"
     />
-    <script type="module" crossorigin src="/flexbreak/assets/index-D5yC03cD.js"></script>
-    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-k2AbiuWK.css">
+    <script type="module" crossorigin src="/flexbreak/assets/index-BqJ2eV1O.js"></script>
+    <link rel="stylesheet" crossorigin href="/flexbreak/assets/index-Dec8OhY1.css">
   </head>
   <body>
     <main>
@@ -168,7 +168,10 @@
             <div class="today-head">
               <h2 id="today-title"><span aria-hidden="true">⏱️</span> Today</h2>
               <span id="today-state" class="today-state"></span>
-              <button type="button" id="toggle-today" class="secondary"></button>
+              <div class="today-buttons">
+                <button type="button" id="pause-today" class="secondary" hidden>⏸ Pause</button>
+                <button type="button" id="toggle-today" class="secondary"></button>
+              </div>
             </div>
             <p id="today-now" class="today-now" role="status"></p>
             <p id="short-night-note" class="short-night-note" hidden></p>
@@ -486,6 +489,7 @@
           <label>Volume <input type="range" id="focus-volume" min="0" max="100" step="5" /></label>
         </div>
         <p class="focus-sound-hint">Plays while you work and fades out on breaks.</p>
+        <button type="button" id="focus-pause" class="secondary" hidden>⏸ Pause</button>
         <div id="focus-finish" class="finish-early"></div>
         <p id="focus-finish-status" class="save-status" role="status"></p>
         <button type="button" id="exit-focus-mode" class="secondary">Exit focus mode <kbd>Esc</kbd></button>
